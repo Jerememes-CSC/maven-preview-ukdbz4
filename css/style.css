@@ -612,3 +612,8 @@ main section + section, section.cat-section, nav.cat-bar + section{
 
 /* one consistent gold tone for every section divider */
 .about,.cta{border-top-color:var(--gold-line)}
+
+/* jingles: two columns of stacked cards, so on desktop and mobile the order reads
+   Clearlake, 540 St. Pete Beach (directly under Clearlake), Nancy Riley, The Bambino Slept Here */
+.audio-cols{align-items:start}
+.audio-col{display:flex;flex-direction:column;gap:22px;min-width:0}
