@@ -417,3 +417,141 @@ section{padding:96px 0;position:relative}
   h2{max-width:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}.js .rv{opacity:1;transform:none}}
+
+/* =====================================================================
+   WHITE THEME (2026-12-08) — light version of the Maven black/red/gold look.
+   Only colors change here; layout, type and spacing come from the rules above.
+   The dark theme is saved as git tag "dark-theme".
+   ===================================================================== */
+:root{
+  --lt-bg:#FBF8F3;          /* warm white page */
+  --lt-tint:#F7EEEA;        /* pale blush for alternating sections (was dark-red tint) */
+  --lt-card:#FFFFFF;        /* cards */
+  --lt-ink:#1E1714;         /* near-black body text */
+  --lt-body:#332A26;        /* paragraph text */
+  --lt-mut:#5E524A;         /* secondary text, 7.1:1 on warm white */
+  --gold-line:#C9AA78;      /* decorative gold hairlines (unchanged) */
+  --gold-text:#7A5A30;      /* gold used as text, 6.0:1 on warm white */
+  --line:rgba(170,132,74,.55);
+}
+html{color-scheme:light}
+body{
+  color:var(--lt-ink);
+  background-color:var(--lt-bg);
+  background-image:
+    radial-gradient(ellipse 48% 42% at 0% 0%, rgba(150,22,26,.07) 0%, transparent 68%),
+    radial-gradient(ellipse 48% 42% at 100% 0%, rgba(150,22,26,.07) 0%, transparent 68%),
+    radial-gradient(ellipse 44% 38% at 0% 100%, rgba(150,22,26,.05) 0%, transparent 66%),
+    radial-gradient(ellipse 44% 38% at 100% 100%, rgba(150,22,26,.05) 0%, transparent 66%);
+}
+body::after{border-color:#B08A52;box-shadow:none}
+
+/* headings keep the Maven red */
+h1,h2{text-shadow:none}
+h3{color:var(--lt-ink)}
+.eyebrow{color:var(--gold-text)}
+.caps-line{color:var(--lt-ink)}
+.lead{color:var(--lt-body)}
+.sub{color:var(--lt-mut)}
+.sub a{color:var(--gold-text);border-bottom-color:rgba(122,90,48,.45)}
+.sub a:hover{color:var(--red);border-color:var(--red)}
+.fine{color:var(--lt-mut)}
+
+/* mockup flag */
+.mockbar{background:#F3ECE4;color:#6B5E55;border-bottom:1px solid rgba(170,132,74,.35)}
+
+/* nav: light header with a soft shadow */
+.nav{background:rgba(251,248,243,.95);border-bottom:1px solid rgba(170,132,74,.4);box-shadow:0 6px 18px -12px rgba(40,10,8,.35)}
+.menu a{color:var(--lt-ink)}
+.menu a:hover{color:var(--red)}
+.burger span{background:var(--lt-ink)}
+
+/* buttons: solid = maroon pill with gold outline (kept); ghost = white pill, maroon text */
+.btn{box-shadow:0 8px 20px -12px rgba(60,10,8,.45)}
+.btn-ghost{background:#FFFFFF;color:var(--maroon) !important;border-color:#B08A52}
+.btn-ghost:hover{background:#F7EEEA;color:var(--maroon) !important;border-color:var(--gold-text)}
+
+/* hero pillars */
+.pillars{border-top-color:rgba(170,132,74,.45)}
+
+/* why / comparisons */
+.why{background:var(--lt-tint);border-color:rgba(170,132,74,.45)}
+.card{background:var(--lt-card);box-shadow:0 10px 30px -22px rgba(60,10,8,.35)}
+.card li{color:var(--lt-body)}
+.x li::before{background:#EFE7DF;color:#6B5E55}
+
+/* os steps */
+.steps li{background:var(--lt-card);box-shadow:0 8px 24px -20px rgba(60,10,8,.35)}
+.steps b{color:var(--gold-text)}
+.steps p{color:var(--lt-mut)}
+.loop{color:var(--lt-mut)}
+
+/* services */
+.svc{background:var(--lt-card);box-shadow:0 8px 24px -20px rgba(60,10,8,.35)}
+.svc ul{color:var(--lt-body)}
+.svc-studio{background:linear-gradient(160deg,#F7EEEA,#FFFFFF 60%)}
+
+/* packages */
+.packages{background:var(--lt-tint);border-color:rgba(170,132,74,.45)}
+.tabs{background:#FFFFFF}
+.tab{color:var(--lt-mut)}
+.plan{background:var(--lt-card);box-shadow:0 10px 30px -22px rgba(60,10,8,.35)}
+.price{color:var(--lt-mut)}
+.setup{color:var(--lt-body)}
+.tbd{color:var(--lt-mut)}
+.incl li{color:var(--lt-body)}
+.incl li::before{color:var(--gold-text)}
+
+/* work chips */
+.chip{color:var(--lt-ink);background:#FFFFFF}
+.chip:hover{color:var(--red)}
+
+/* about */
+.about{background:var(--lt-tint);border-top-color:rgba(170,132,74,.45)}
+.about-img img{box-shadow:0 18px 40px -22px rgba(60,10,8,.45)}
+.about-copy p{color:var(--lt-body)}
+.about-copy strong{color:var(--lt-ink)}
+.person{background:var(--lt-card);box-shadow:0 8px 24px -20px rgba(60,10,8,.35)}
+.person h3{color:var(--lt-ink)}
+.person p{color:var(--lt-body)}
+.person .role{color:var(--gold-text)}
+
+/* cta + form */
+.cta{color:var(--lt-ink);border-top-color:rgba(170,132,74,.45)}
+.cta .lead{color:var(--lt-body)}
+.form{background:#FFFFFF;color:var(--lt-ink);box-shadow:0 22px 50px -28px rgba(60,10,8,.4)}
+.mock-tag{background:#F7EEEA;color:var(--gold-text)}
+.form label{color:var(--lt-ink)}
+.form input,.form textarea{background:#FBF8F3;border-color:rgba(170,132,74,.5);color:var(--lt-ink)}
+.form input::placeholder,.form textarea::placeholder{color:#8A7C72}
+.form input:focus,.form textarea:focus{background:#FFFFFF;border-color:var(--gold-text);box-shadow:0 0 0 3px rgba(176,138,82,.22)}
+.form-note{color:var(--gold-text)}
+
+/* footer: light */
+.foot{background:#F3ECE4;border-top:1px solid rgba(170,132,74,.45);color:var(--lt-ink)}
+.foot p{color:var(--lt-mut)}
+.foot a:hover{color:var(--red)}
+.foot-links{color:var(--lt-ink)}
+.legal{color:#6B5E55;border-top-color:rgba(170,132,74,.35)}
+.legal a{color:var(--lt-ink)}
+
+/* category bar + cards */
+.cat-bar{background:rgba(251,248,243,.96);border-bottom:1px solid rgba(170,132,74,.4)}
+.cat-bar a{color:var(--lt-ink);background:#FFFFFF}
+.cat-bar a:hover,.cat-bar a:focus{color:var(--red)}
+.cat-card{background:var(--lt-card);box-shadow:0 8px 24px -20px rgba(60,10,8,.35)}
+.cat-card b{color:var(--gold-text)}
+.cat-card p{color:var(--lt-mut)}
+
+/* audio cards: drop the invert filter that made players dark */
+.audio-card{background:var(--lt-card);box-shadow:0 10px 30px -22px rgba(60,10,8,.35)}
+.audio-card p{color:var(--lt-mut)}
+.audio-card audio{filter:none;opacity:1}
+.note{color:var(--lt-mut)}
+.logo-card{box-shadow:0 8px 24px -20px rgba(60,10,8,.35)}
+
+@media (max-width:860px){
+  .nav{background:#FBF8F3}
+  .menu{background:#FBF8F3;border-bottom:1px solid rgba(170,132,74,.4)}
+  .menu.open{box-shadow:0 18px 32px -14px rgba(60,10,8,.35)}
+}
